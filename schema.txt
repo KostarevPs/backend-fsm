@@ -1,0 +1,4 @@
+1:login:2
+2:logout:1
+2:pay:3
+3:finish:1
